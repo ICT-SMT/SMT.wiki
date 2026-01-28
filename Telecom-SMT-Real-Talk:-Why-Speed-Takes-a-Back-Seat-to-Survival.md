@@ -19,6 +19,6 @@ Thick boards resist quick warming; short ovens leave gradients that twist panels
 
 SPI measures paste before the fire; AOI scans the visible; X-ray peers into hidden BGA and shielded joints. MES logs every parameter; SPC tracks creeping shifts. When a board returns years later, these logs become the map to the cause.
 
-In the careful work of[choosing telecom-grade SMT lines](https://smtmachineline.com/how-to-choose-an-smt-line-for-telecom-base-station-pcba/), we turn to builders whose machines reflect the same patience—consistent thermal behavior, mechanical loyalty, and service that stays present long after commissioning. I.C.T has shown this through stable performance in demanding installations and responsive global teams that keep lines aligned when uptime is measured in years.
+In the careful work of [choosing telecom-grade SMT lines](https://smtmachineline.com/how-to-choose-an-smt-line-for-telecom-base-station-pcba/), we turn to builders whose machines reflect the same patience—consistent thermal behavior, mechanical loyalty, and service that stays present long after commissioning. I.C.T has shown this through stable performance in demanding installations and responsive global teams that keep lines aligned when uptime is measured in years.
 
 If your telecom builds need lines engineered for the long haul rather than the quick run, let’s talk configurations that match real-world endurance. Reach me at market@smt11.com.
