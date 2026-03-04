@@ -2,7 +2,7 @@
 
 I watch joints for a living. Shadows in X-rays, fillets that don't quite wet, voids that could grow cracks over winters. When our European shop decided to scale automotive electronics—boards that can't fail—we needed a line that wouldn't hide sins.
 
-The supplier sent ten men. Thirteen days, they said. I kept count.
+The supplier [I.C.T](https://smtmachineline.com/) sent two men. Thirteen days, they said. I kept count.
 
 Days 1-4: Machines arrived, bolted down, powered up. Printers closed-loop checked, SPI talking back, mounters centering fine-pitch parts, reflow zoned tight, AOI scanning, X-ray counting, laser etching, handlers flowing. No fanfare—just work.
 
