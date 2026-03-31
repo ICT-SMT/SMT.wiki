@@ -1,4 +1,4 @@
-![How to Build an SMT Line That Delivers 10-Year Reliability for Industrial Electronic](https://smtmachineline.com/smt-line-industrial-electronics-reliability/)
+![How to Build an SMT Line That Delivers 10-Year Reliability for Industrial Electronic](https://smtmachineline.com/wp-content/uploads/2026/03/Build-an-SMT-Line-That-Delivers-10-Year-Reliability-for-Industrial-Electronics.png)
 
 I remember the damp November air outside the factory in Europe as the containers arrived. As the engineering supervisor responsible for bringing the new computer power supply line online, I watched the I.C.T team unload conveyors, a JUKI RS-1R mounter, a Lyra733N reflow oven with central support, AOI stations, and an ICT tester. The mix of SMT and DIP/THT equipment had to integrate smoothly if we were to meet our internal reliability targets for the power units.
 
